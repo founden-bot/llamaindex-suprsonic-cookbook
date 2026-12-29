@@ -17,7 +17,7 @@ python examples/live_web_rag.py "AI agent APIs"
 
 ## Cost Comparison: One Suprsonic Key vs Fragmented Agent APIs
 
-Instead of paying several separate monthly SaaS minimums, every example in this repository runs on **one `SUPRSONIC_API_KEY`** and one **non-expiring prepaid balance** ($0/month minimum):
+Instead of paying several separate monthly SaaS minimums, every example in this repository runs on **one `SUPRSONIC_API_KEY`** and one **prepaid balance** ($0/month minimum):
 
 | Workload | Separate Vendor Typical Cost | Suprsonic Volume Balance Rate | Savings |
 |---|---|---|---|
@@ -34,8 +34,8 @@ Prices compared are each vendor's own published price on the plan named, at the 
 
 ### What Suprsonic Credits Actually Buy (Plain English)
 - **Free start:** 25 free credits on signup, no credit card required.
-- **One-time prepaid credit packs (never expire, no monthly subscription):**
-  - **$9 Starter Pack** ([`starter_500`](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)): **500 non-expiring credits** for immediate production testing and small apps.
+- **One-time prepaid credit packs (valid for 12 months, no monthly subscription):**
+  - **$9 Starter Pack** ([`starter_500`](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)): **500 credits valid for 12 months** for immediate production testing and small apps.
   - **$25 Starter Balance** ([`balance_25`](https://suprsonic.ai/app/api?buy_pack=balance_25&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)) or **$25 Builder Pack** (2,000 credits)
   - **$99 Pro Pack** ([`pro_99`](https://suprsonic.ai/app/api?buy_pack=pro_99&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)): **9,000 credits (+10% bonus)** for production agent & agency builds
   - **$250 Growth Pack** ([`volume_250`](https://suprsonic.ai/app/api?buy_pack=volume_250&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)): **23,000 credits (+15% bonus)** or **$250 / $500 Volume Balances** ([`balance_250`](https://suprsonic.ai/app/api?buy_pack=balance_250&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook) / [`balance_500`](https://suprsonic.ai/app/api?buy_pack=balance_500&utm_source=github&utm_medium=cookbook&utm_campaign=llamaindex-suprsonic-cookbook)) billed directly at the per-1,000 rates above.
@@ -58,7 +58,7 @@ New media pay-per-call routes live alongside search/scrape: `POST https://suprso
 
 - **Official Make.com App (Approved & Live):** Connect Suprsonic directly inside Make (`suprsonic-qaz249`, 6 native modules including universal API call across all 26 `/v1/*` routes). Setup guide: https://suprsonic.ai/integrations/make
 - **A2A v0.3 Agent Card & JSON-RPC Endpoint:** Machine-readable agent card at `https://suprsonic.ai/.well-known/agent-card.json` and live A2A JSON-RPC endpoint at `https://suprsonic.ai/a2a` (Grade A conformance).
-- **Quickstart Pricing:** Start free with 25 credits at https://suprsonic.ai/get-api-key, grab a $9 Starter Pack (500 non-expiring credits) at https://suprsonic.ai/app/api?buy_pack=starter_500, or call all 26 endpoints keyless over x402 / Stripe MPP at https://suprsonic.ai/pay-per-call.
+- **Quickstart Pricing:** Start free with 25 credits at https://suprsonic.ai/get-api-key, grab a $9 Starter Pack (500 credits, valid for 12 months) at https://suprsonic.ai/app/api?buy_pack=starter_500, or call all 26 endpoints keyless over x402 / Stripe MPP at https://suprsonic.ai/pay-per-call.
 
 ### Official No-Code & Agent Integrations
 - **Official n8n Verified Community Node** (approved for n8n Cloud and self-hosted): search **Suprsonic** (`n8n-nodes-suprsonic`) in n8n or download ready-to-import workflow JSON blueprints at [suprsonic.ai/integrations/n8n](https://suprsonic.ai/integrations/n8n).
